@@ -1,0 +1,23 @@
+# การตั้งค่าความจุแต่ละระดับ (Tier)
+tiers:
+  1:
+    capacity: 2048
+    name: "&fBasic Drawer (Tier 1)"
+  2:
+    capacity: 8192
+    name: "&aIron Drawer (Tier 2)"
+  3:
+    capacity: 32768
+    name: "&bDiamond Drawer (Tier 3)"
+  4:
+    capacity: 131072
+    name: "&dNetherite Drawer (Tier 4)"
+
+# ข้อความแจ้งเตือน
+messages:
+  prefix: "&8[&6Drawer&8] &r"
+  no-permission: "&cคุณไม่มีสิทธิ์ใช้คำสั่งนี้"
+  drawer-full: "&cกล่องเต็มความจุแล้ว!"
+  wrong-item: "&cไอเทมไม่ตรงกับที่เก็บอยู่ในกล่องนี้!"
+  upgraded: "&aอัปเกรดกล่องเป็น Tier %tier% (ความจุ %capacity% ชิ้น) สำเร็จ!"
+  max-tier: "&eกล่องนี้อยู่ในระดับสูงสุดแล้ว!"

@@ -1,0 +1,14 @@
+name: SimpleDrawers
+version: 1.0.0
+main: com.guyth.simpledrawers.SimpleDrawersPlugin
+api-version: '1.21'
+description: Storage Drawers style plugin for Paper 1.21.10
+commands:
+  drawer:
+    description: Manage and give Storage Drawers or Upgrades
+    usage: /drawer <give|upgrade|reload>
+    permission: simpledrawers.admin
+permissions:
+  simpledrawers.admin:
+    description: Allows using /drawer commands
+    default: op
